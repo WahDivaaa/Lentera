@@ -102,11 +102,11 @@
 
     <!-- Best Seller -->
     <div class="mx-auto max-w-2xl px-4 py-8 sm:px-6 sm:py-10 lg:max-w-7xl lg:px-8 shadow-md mt-24 drop-shadow-lg">
-        <h2 class="text-2xl font-bold tracking-tight text-gray-900">Best Seller Product</h2>
+        <h2 class="text-2xl font-bold tracking-tight text-gray-900">Best Product</h2>
 
         <div class="mt-6 grid grid-cols-1 gap-x-3 gap-y-5 sm:grid-cols-2 lg:grid-cols-5 xl:gap-x-4">
             @foreach ($bestseller as $best)
-                <div class="group relative border-2 p-3 shadow-md shadow-indigo-500/40 rounded-lg max-w-60 max-h-72 ransform hover:scale-105 transition-background duration-300 ease-in-out">
+                <div class="group relative border-2 p-3 shadow-md shadow-indigo-500/40 rounded-lg max-w-60 max-h-72 transform hover:scale-105 transition-background duration-300 ease-in-out">
                     <div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-md bg-gray-200 lg:aspect-none group-hover:opacity-75 lg:h-80 max-h-52 transition-background duration-300 ease-in-out">
                         <img src="{{ $best->image }}" alt="Front of men&#039;s Basic Tee in black."
                             class="max-h-52 max-w-52 object-cover object-center lg:h-full lg:w-full">

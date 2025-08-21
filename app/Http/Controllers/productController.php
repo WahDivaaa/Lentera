@@ -53,8 +53,6 @@ class productController extends Controller
             return redirect()->back()->withErrors($validator)->withInput();
         }
 
-
-
         $data = product::create([
             'name' => $request->name,
             'category_id' => $request->category_id,

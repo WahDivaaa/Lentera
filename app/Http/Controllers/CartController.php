@@ -20,13 +20,6 @@ class CartController extends Controller
             
             return view('keranjang', compact('carts', 'total'));
         }
-
-        $carts = Cart::where('user_id', Auth::user()->id)->with('product')->get();
-        $total = $carts->sum(function ($cart) {
-            return $cart->qty * $cart->product->harga;
-        });
-        
-        return view('keranjang', compact('carts', 'total'));
         
     }
 
@@ -47,8 +40,7 @@ class CartController extends Controller
                 'qty' => 1,
             ]);
         }
-
-    
+        
         return redirect()->route('cart.index')->with('success', 'Product successfully added to your cart');
     }
     

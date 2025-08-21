@@ -155,11 +155,17 @@
 
     <!-- foooter -->
     <footer class="border-t-2 border-indigo-500/40 bg-indigo-800 mt-24 text-white">
-        <div class=" w-1/3 mx-10 py-10">
-            <img src="{{ asset('img/logo.png') }}" alt="" class="h-28">
-            <p class="py-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe officiis rem dolorum illum
-                nesciunt. Necessitatibus?.</p>
+        <div class="mx-10 py-10">
             <div class="flex gap-5">
+                <img src="{{ asset('img/logo.png') }}" alt="" class="h-28">
+                <p class="py-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe officiis rem dolorum illum
+                    nesciunt. Necessitatibus?.</p>
+                <p class="py-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe officiis rem dolorum illum
+                    nesciunt. Necessitatibus?.</p>
+                <p class="py-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe officiis rem dolorum illum
+                    nesciunt. Necessitatibus?.</p>
+            </div>
+            <div class="flex ml-7 gap-5">
                 <a href=""><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                         stroke-linecap="round" stroke-linejoin="round"

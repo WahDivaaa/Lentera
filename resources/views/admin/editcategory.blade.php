@@ -9,7 +9,7 @@
 <div class="container mx-auto p-3">
     <div class="flex items-center justify-between mb-6">
         <h1 class="font-bold text-3xl"></h1>
-        <a href="{{ route('adminpage.order.index') }}">
+        <a href="{{ route('adminpage.category.index') }}">
             <button type="button" class="btn bg-red-600 text-white py-1 px-4 rounded-lg hover:bg-red-700">
                 &lt; Back
             </button>
@@ -19,7 +19,7 @@
     <div class="mr-4 rounded-xl bg-gray-50">
         <div class=" shadow-lg rounded-xl overflow-hidden">
             <div class="p-6">
-                <h2 class="text-xl font-medium text-center text-gray-900 mb-6">Edit an Order Here!</h2>
+                <h2 class="text-xl font-medium text-center text-gray-900 mb-6">Edit a Category Here!</h2>
                 <form action="{{route('adminpage.category.update',[$data->id])}}" method="POST" id=""
                     class="space-y-4 ">
                     @csrf

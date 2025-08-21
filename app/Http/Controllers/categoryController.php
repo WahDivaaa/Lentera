@@ -13,10 +13,6 @@ class categoryController extends Controller
         $carts = Cart::all();
         $category = Category::with('products')->find($id);
 
-        if (!$category) {
-            return redirect()->back()->with('error', 'Category not found');
-        }
-
         return view('categoryDetail', compact('category', 'carts'));
     }
     /**
@@ -24,26 +20,18 @@ class categoryController extends Controller
      */
     public function index()
     {
-        $categories = Category::withCount('products')->get(); // Menghitung jumlah produk per kategori
+        $categories = Category::withCount('products')->get();
         return view('admin.category', compact('categories'));
     }
 
-    /**
-     * Show the form for creating a new resource.
-     */
+
     public function create()
     {
-        //
         return view('admin.createcategory');
     }
 
-    /**
-     * Store a newly created resource in storage.
-     */
     public function store(Request $request)
     {
-        // return dd($request);
-        //
         category::create([
             'category' => $request->category,
         ]);
@@ -61,22 +49,15 @@ class categoryController extends Controller
     }
 
 
-    /**
-     * Show the form for editing the specified resource.
-     */
+
     public function edit(category $category)
     {
-        //
         $data = $category;
         return view('admin.editcategory', compact('data'));
     }
 
-    /**
-     * Update the specified resource in storage.
-     */
     public function update(Request $request, category $category)
     {
-        //
         category::where('id', $category->id)->update([
             'category' => $request->category,
         ]);

@@ -38,7 +38,7 @@
                             <option value="">-- Choose Category --</option>
                             @foreach ($categories as $category)
 
-                            <option value="{{$category->id}}">{{$category->category}}</option>
+                            <option  value="{{$category->id}}">{{$category->category}}</option>
 
                             @endforeach
                         </select>
